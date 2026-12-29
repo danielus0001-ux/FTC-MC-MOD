@@ -1,3 +1,9 @@
+# How to play? #
+1.download fullversion.zip<img width="1796" height="1272" alt="image" src="https://github.com/user-attachments/assets/c92dc2ad-bbbe-4c5a-9ffc-7bf1abe52f28" />
+2.
+
+
+
 # FirstFTC Mod — Minecraft 1.19.2 Forge 开发工程
 
 这是一个已经在当前电脑上配置并验证过的 Forge 模组工程，可以直接用 IntelliJ IDEA 打开、改代码、启动游戏和打包。
