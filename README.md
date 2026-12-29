@@ -1,9 +1,15 @@
 # How to play? #
 1.download fullversion.zip<img width="1796" height="1272" alt="image" src="https://github.com/user-attachments/assets/c92dc2ad-bbbe-4c5a-9ffc-7bf1abe52f28" />
-2.
-
-
-
+2.unzip
+3.open PCL   <img width="1458" height="212" alt="image" src="https://github.com/user-attachments/assets/2986d119-bb85-4b6e-a7ca-1599b480b37f" />
+4.wait for download game, if PCL cannot download, try open PCL again. IF also cannot download, try to download firstftc-1.1.5.jar for 1.19.2 forge.
+<img width="1700" height="1014" alt="image" src="https://github.com/user-attachments/assets/08c42513-e965-4655-97c1-b3c43981b02d" />
+<img width="1730" height="1048" alt="image" src="https://github.com/user-attachments/assets/9cf0a622-45f8-4268-a4c4-a1cfb975997b" />
+5.click start game(启动游戏)<img width="1680" height="1000" alt="image" src="https://github.com/user-attachments/assets/5b0f6546-7564-47bc-a487-da29a380e166" />
+6.If you want play Multiplayer, make sure you have Official Minecraft account. And click <img width="168" height="88" alt="image" src="https://github.com/user-attachments/assets/802bb8cd-c157-45b6-9be3-7dd4b6998495" />.
+7.when open the game, click <img width="1288" height="182" alt="image" src="https://github.com/user-attachments/assets/37261af2-839b-4613-a04d-b4b9a097b799" />, and click <img width="926" height="126" alt="image" src="https://github.com/user-attachments/assets/5fb3de10-541a-4346-8c05-b9013f81d520" />, find FTC in world type.
+8.when you see<img width="2560" height="1434" alt="image" src="https://github.com/user-attachments/assets/682124e5-5436-4ecd-82c9-b039ae0cf3e4" />that means you can start play game.
+have fun :)
 # FirstFTC Mod — Minecraft 1.19.2 Forge 开发工程
 
 这是一个已经在当前电脑上配置并验证过的 Forge 模组工程，可以直接用 IntelliJ IDEA 打开、改代码、启动游戏和打包。
